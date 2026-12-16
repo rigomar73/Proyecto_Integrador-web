@@ -15,6 +15,9 @@ window.LoGi18n = (function () {
       nav_wireframes: 'Wireframes',
       nav_contact: 'Contacto',
       nav_auth: 'Ingresar / Perfil',
+      sidenav_games_title: 'Juegos',
+      sidenav_active_badge: 'Activo',
+      sidenav_nav_title: 'Navegación',
       hero_title: 'Encuentra tu partida ideal',
       hero_desc:
         'League of Games es tu plataforma centralizada para encontrar lobbies, servidores y completar equipos en tus videojuegos favoritos. Olvídate de buscar en múltiples redes sociales; aquí ves los cupos, modos y rangos en tiempo real. "Jugar solo no es un problema"',
@@ -57,6 +60,9 @@ window.LoGi18n = (function () {
       nav_wireframes: 'Wireframes',
       nav_contact: 'Contact',
       nav_auth: 'Sign In / Profile',
+      sidenav_games_title: 'Games',
+      sidenav_active_badge: 'Active',
+      sidenav_nav_title: 'Navigation',
       hero_title: 'Find your ideal match',
       hero_desc:
         'League of Games is your centralized platform to find lobbies, servers, and complete squads in your favorite video games. Forget searching across multiple social networks; here you see slots, modes, and ranks in real time. "Playing alone is not a problem"',
