@@ -4,99 +4,151 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nosotros - League of Games</title>
+  <meta name="description" content="Conoce la misión, visión y el equipo desarrollador detrás de League of Games en Univalle Tuluá.">
+  <meta name="keywords" content="League of Games, nosotros, misión, visión, equipo, Univalle Tuluá">
+  <meta property="og:title" content="Nosotros - League of Games">
+  <meta property="og:description" content="Misión, visión e integrantes del proyecto League of Games.">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <!-- Tipografías: Rubik (títulos) y Open Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-  <nav class="white z-depth-0">
-    <div class="nav-wrapper container">
-      <a href="index.html" class="brand-logo black-text">League of Games</a>
-      <ul class="right hide-on-med-and-down">
-        <li><a class="black-text" href="index.html">Inicio</a></li>
-        <li class="active"><a class="black-text" href="nosotros.html">Nosotros</a></li>
-        <li><a class="black-text" href="objetivos.html">Objetivos</a></li>
-        <li><a class="black-text" href="avances.html">Avances</a></li>
-        <li><a class="black-text" href="contacto.html">Contacto</a></li>
-      </ul>
+  <header>
+    <nav class="z-depth-0" aria-label="Navegación principal">
+      <div class="nav-wrapper container">
+        <a href="index.html" class="brand-logo">
+          <img src="img/logo-LoG-espada.png" alt="Logo League of Games">
+          League of Games
+        </a>
+        <a href="#" data-target="mobile-nav" class="sidenav-trigger right" aria-label="Abrir menú de navegación">
+          <i class="material-icons" aria-hidden="true">menu</i>
+        </a>
+        <ul class="right hide-on-med-and-down nav-links">
+          <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+          <li><a href="minecraft.html" data-i18n="nav_minecraft">Minecraft</a></li>
+          <li class="active"><a href="nosotros.html" aria-current="page" data-i18n="nav_about">Nosotros</a></li>
+          <li><a href="objetivos.html" data-i18n="nav_objectives">Objetivos</a></li>
+          <li><a href="avances.html" data-i18n="nav_progress">Avances</a></li>
+          <li><a href="wireframe.html" data-i18n="nav_wireframes">Wireframes</a></li>
+          <li><a href="contacto.html" data-i18n="nav_contact">Contacto</a></li>
+          <li><a href="auth.html" data-i18n="nav_auth">Ingresar / Perfil</a></li>
+          <li>
+            <button type="button" class="nav-icon-btn notif-toggle" aria-label="Activar notificaciones" aria-pressed="false">
+              <i class="material-icons" aria-hidden="true">notifications</i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-icon-btn theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+              <i class="material-icons" aria-hidden="true">dark_mode</i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-lang-btn lang-toggle" aria-label="Cambiar idioma a inglés" aria-pressed="false">ES | EN</button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <ul class="sidenav" id="mobile-nav">
+      <li><a href="index.html" data-i18n="nav_home"><i class="material-icons" aria-hidden="true">home</i>Inicio</a></li>
+      <li><a href="minecraft.html" data-i18n="nav_minecraft"><i class="material-icons" aria-hidden="true">sports_esports</i>Minecraft</a></li>
+      <li class="active"><a href="nosotros.html" aria-current="page" data-i18n="nav_about"><i class="material-icons" aria-hidden="true">groups</i>Nosotros</a></li>
+      <li><a href="objetivos.html" data-i18n="nav_objectives"><i class="material-icons" aria-hidden="true">flag</i>Objetivos</a></li>
+      <li><a href="avances.html" data-i18n="nav_progress"><i class="material-icons" aria-hidden="true">timeline</i>Avances</a></li>
+      <li><a href="wireframe.html" data-i18n="nav_wireframes"><i class="material-icons" aria-hidden="true">design_services</i>Wireframes</a></li>
+      <li><a href="contacto.html" data-i18n="nav_contact"><i class="material-icons" aria-hidden="true">mail</i>Contacto</a></li>
+      <li><a href="auth.html" data-i18n="nav_auth"><i class="material-icons" aria-hidden="true">person</i>Ingresar / Perfil</a></li>
+      <li class="sidenav-controls">
+        <button type="button" class="nav-icon-btn notif-toggle" aria-label="Activar notificaciones" aria-pressed="false">
+          <i class="material-icons" aria-hidden="true">notifications</i>
+        </button>
+        <button type="button" class="nav-icon-btn theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <i class="material-icons" aria-hidden="true">dark_mode</i>
+        </button>
+        <button type="button" class="nav-lang-btn lang-toggle" aria-label="Cambiar idioma a inglés" aria-pressed="false">ES | EN</button>
+      </li>
+    </ul>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="margin-bottom: 40px;">
+      <h1 class="center-align page-title">Nosotros</h1>
+
+      <div class="row">
+        <div class="col s12 m6">
+          <div class="card">
+            <div class="card-content">
+              <h2 class="card-title">Misión</h2>
+              <p>Reunir en un solo sitio los lobbies y servidores de videojuegos para que los jugadores encuentren partida rápido, viendo los cupos, el rango o modo y si es público o privado.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card">
+            <div class="card-content">
+              <h2 class="card-title">Visión</h2>
+              <p>Ser el sitio al que los jugadores entran primero cuando quieren completar un equipo o buscar servidor, en vez de buscar en Discord y redes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="center-align" style="font-size: 1.75rem; margin-top: 2rem;">Integrantes</h2>
+
+      <div class="row">
+        <!-- Tarjeta Miguel -->
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-image">
+              <img src="img/foto-miguel.jpg" loading="lazy" alt="Foto de Miguel Angel Sanclemente">
+            </div>
+            <div class="card-content center-align">
+              <h3 class="card-title" style="font-size: 1.35rem;">Miguel Angel Sanclemente</h3>
+              <p>Rol: Dev</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Rigoberto -->
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-image">
+              <img src="img/foto-rigoberto.jpg" loading="lazy" alt="Foto de Rigoberto Ospina">
+            </div>
+            <div class="card-content center-align">
+              <h3 class="card-title" style="font-size: 1.35rem;">Rigoberto Ospina</h3>
+              <p>Rol: Jefe Ejecutivo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Jose Manuel -->
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-image">
+              <img src="img/foto-jose.jpg" loading="lazy" alt="Foto de Jose Manuel Castaño R.">
+            </div>
+            <div class="card-content center-align">
+              <h3 class="card-title" style="font-size: 1.35rem;">Jose Manuel Castaño R.</h3>
+              <p>Rol: Community Manager</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-  </nav>
+  </main>
 
-  <div class="container">
-
-    <h4 class="center-align">Nosotros</h4>
-
-    <div class="row">
-      <div class="col s12 m6">
-        <div class="card">
-          <div class="card-content">
-            <span class="card-title">Misión</span>
-            <p>Reunir en un solo sitio los lobbies y servidores de videojuegos para que los jugadores encuentren partida rápido, viendo los cupos, el rango o modo y si es público o privado.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col s12 m6">
-        <div class="card">
-          <div class="card-content">
-            <span class="card-title">Visión</span>
-            <p>Ser el sitio al que los jugadores entran primero cuando quieren completar un equipo o buscar servidor, en vez de buscar en Discord y redes.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <h5 class="center-align">Integrantes</h5>
-
-    <div class="row">
-      <!-- Tarjeta Miguel -->
-      <div class="col s12 m4">
-        <div class="card">
-          <div class="card-image">
-            <!-- REEMPLAZA AQUI LA IMAGEN -->
-            <img src="img/foto-miguel.jpg" alt="Avatar de Miguel">
-          </div>
-          <div class="card-content center-align">
-            <span class="card-title">Miguel Angel Sanclemente</span>
-            <p>Rol: Dev</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tarjeta Rigoberto -->
-      <div class="col s12 m4">
-        <div class="card">
-          <div class="card-image">
-            <!-- REEMPLAZA AQUI LA IMAGEN -->
-            <img src="img/foto-rigoberto.jpg" alt="Avatar de Rigoberto">
-          </div>
-          <div class="card-content center-align">
-            <span class="card-title">Rigoberto Ospina</span>
-            <p>Rol: Jefe Ejecutivo</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tarjeta Jose Manuel -->
-      <div class="col s12 m4">
-        <div class="card">
-          <div class="card-image">
-            <!-- REEMPLAZA AQUI LA IMAGEN -->
-            <img src="img/foto-jose.jpg" alt="Avatar de Jose Manuel">
-          </div>
-          <div class="card-content center-align">
-            <span class="card-title">Jose Manuel Castaño R.</span>
-            <p>Rol: Community Manager</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <footer class="page-footer white">
-    <div class="footer-copyright grey-text text-darken-2">
-      <div class="container grey-text text-darken-2 center-align">
+  <footer class="page-footer">
+    <div class="footer-copyright">
+      <div class="container center-align">
         League of Games - Proyecto Integrador I - Grupo 50 - Univalle Tuluá
       </div>
     </div>
@@ -104,5 +156,7 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/notifications.js"></script>
 </body>
 </html>

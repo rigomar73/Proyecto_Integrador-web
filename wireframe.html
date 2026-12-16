@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframes - League of Games</title>
+  <meta name="description" content="Galería de wireframes, paleta de colores y tipografía del diseño de League of Games.">
+  <meta name="keywords" content="League of Games, wireframes, diseño UI, paleta de colores, Rubik, Open Sans">
+  <meta property="og:title" content="Wireframes - League of Games">
+  <meta property="og:description" content="Bocetos, wireframes, paleta de colores y tipografía de League of Games.">
+  <meta property="og:type" content="website">
+  <!-- CDN de Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <!-- Tipografías: Rubik (títulos) y Open Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header>
+    <nav class="z-depth-0" aria-label="Navegación principal">
+      <div class="nav-wrapper container">
+        <a href="index.html" class="brand-logo">
+          <img src="img/logo-LoG-espada.png" alt="Logo League of Games">
+          League of Games
+        </a>
+        <a href="#" data-target="mobile-nav" class="sidenav-trigger right" aria-label="Abrir menú de navegación">
+          <i class="material-icons" aria-hidden="true">menu</i>
+        </a>
+        <ul class="right hide-on-med-and-down nav-links">
+          <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+          <li><a href="minecraft.html" data-i18n="nav_minecraft">Minecraft</a></li>
+          <li><a href="nosotros.html" data-i18n="nav_about">Nosotros</a></li>
+          <li><a href="objetivos.html" data-i18n="nav_objectives">Objetivos</a></li>
+          <li><a href="avances.html" data-i18n="nav_progress">Avances</a></li>
+          <li class="active"><a href="wireframe.html" aria-current="page" data-i18n="nav_wireframes">Wireframes</a></li>
+          <li><a href="contacto.html" data-i18n="nav_contact">Contacto</a></li>
+          <li><a href="auth.html" data-i18n="nav_auth">Ingresar / Perfil</a></li>
+          <li>
+            <button type="button" class="nav-icon-btn notif-toggle" aria-label="Activar notificaciones" aria-pressed="false">
+              <i class="material-icons" aria-hidden="true">notifications</i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-icon-btn theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+              <i class="material-icons" aria-hidden="true">dark_mode</i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-lang-btn lang-toggle" aria-label="Cambiar idioma a inglés" aria-pressed="false">ES | EN</button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <ul class="sidenav" id="mobile-nav">
+      <li><a href="index.html" data-i18n="nav_home"><i class="material-icons" aria-hidden="true">home</i>Inicio</a></li>
+      <li><a href="minecraft.html" data-i18n="nav_minecraft"><i class="material-icons" aria-hidden="true">sports_esports</i>Minecraft</a></li>
+      <li><a href="nosotros.html" data-i18n="nav_about"><i class="material-icons" aria-hidden="true">groups</i>Nosotros</a></li>
+      <li><a href="objetivos.html" data-i18n="nav_objectives"><i class="material-icons" aria-hidden="true">flag</i>Objetivos</a></li>
+      <li><a href="avances.html" data-i18n="nav_progress"><i class="material-icons" aria-hidden="true">timeline</i>Avances</a></li>
+      <li class="active"><a href="wireframe.html" aria-current="page" data-i18n="nav_wireframes"><i class="material-icons" aria-hidden="true">design_services</i>Wireframes</a></li>
+      <li><a href="contacto.html" data-i18n="nav_contact"><i class="material-icons" aria-hidden="true">mail</i>Contacto</a></li>
+      <li><a href="auth.html" data-i18n="nav_auth"><i class="material-icons" aria-hidden="true">person</i>Ingresar / Perfil</a></li>
+      <li class="sidenav-controls">
+        <button type="button" class="nav-icon-btn notif-toggle" aria-label="Activar notificaciones" aria-pressed="false">
+          <i class="material-icons" aria-hidden="true">notifications</i>
+        </button>
+        <button type="button" class="nav-icon-btn theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <i class="material-icons" aria-hidden="true">dark_mode</i>
+        </button>
+        <button type="button" class="nav-lang-btn lang-toggle" aria-label="Cambiar idioma a inglés" aria-pressed="false">ES | EN</button>
+      </li>
+    </ul>
+  </header>
+
+  <main id="main-content">
+  <div class="container" style="margin-top: 30px; margin-bottom: 60px;">
+    <h1 class="center-align page-title">Wireframes</h1>
+    <p class="center-align flow-text wf-intro">
+      Estos son los bocetos y wireframes del diseño de League of Games: desde los dibujos a mano hasta las vistas móvil y web del buscador de lobbies, la tienda y el registro de usuarios.
+    </p>
+
+    <!-- Pestañas -->
+    <ul class="tabs">
+      <li class="tab col s6"><a class="active" href="#movil">Móvil</a></li>
+      <li class="tab col s6"><a href="#web">Web</a></li>
+    </ul>
+
+    <!-- MÓVIL -->
+    <div id="movil" class="section">
+      <div class="row wf-row">
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-1.jpg" loading="lazy" alt="Wireframe móvil: inicio y menú">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Inicio y menú</span>
+              <p>Listado de juegos con cupos y menú con Tienda, Juegos, Noticias y Preguntas y Respuestas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-2.jpg" loading="lazy" alt="Wireframe móvil: iniciar sesión y registro">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Sesión y registro</span>
+              <p>Inicio de sesión con redes (Facebook, Reddit, Google) y formulario de registro con selección de juegos y CAPTCHA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row wf-row">
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-3.jpg" loading="lazy" alt="Wireframe móvil: Top Servidores">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Top Servidores</span>
+              <p>Buscador de servidores y tarjetas con nombre, cupos y botón «Unirte».</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-4.jpg" loading="lazy" alt="Wireframe móvil: opciones de filtrado">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Opciones de filtrado</span>
+              <p>Filtro por juego, disponibilidad y tipo de servidor (público o privado).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WEB -->
+    <div id="web" class="section">
+      <div class="row wf-row">
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-5.jpg" loading="lazy" alt="Boceto a mano de la página de inicio">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Boceto web: Inicio</span>
+              <p>Menú lateral por juego (LoL, Valorant, Minecraft, CS:GO), noticias y tarjetas de lobbies con cupos, rango y botón «Unirme».</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-6.jpg" loading="lazy" alt="Boceto a mano de servidores de Minecraft">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Boceto web: Servidores de Minecraft</span>
+              <p>Lista paginada con buscador, filtro, modal con IP para copiar y estado público o privado.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-7.jpg" loading="lazy" alt="Wireframe web: tienda">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Tienda</span>
+              <p>Menú lateral por juego, productos (servidores, Valorant Points, Riot Points, CS money), carrito y panel de compra.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-8.jpg" loading="lazy" alt="Wireframe web: iniciar sesión">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Iniciar sesión</span>
+              <p>Acceso con Google, Apple o Facebook, o con correo electrónico de una cuenta existente.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card wf-card">
+            <div class="card-image">
+              <img class="materialboxed" src="img/wireframes/wireframe-9.jpg" loading="lazy" alt="Wireframe web: registro">
+            </div>
+            <div class="card-content">
+              <span class="card-title">Registrarse</span>
+              <p>Correo, juego favorito, contraseña con confirmación y aceptación de términos y condiciones.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section id="colores" class="seccion">
+    <h2>Paleta de colores</h2>
+    <p>Azul noche y dorado: confianza, concentración y logro.</p>
+
+    <div class="paleta-colores">
+
+    <div class="grupo-colores">
+        <h3 class="titulo-modo">🌙 Modo noche</h3>
+
+        <div class="colores-grid">
+            <div class="color-card">
+                <div class="color-muestra" style="background:#142238;"></div>
+                <div><h3>Fondo</h3><p>#142238</p></div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-muestra" style="background:#0F1B2D;"></div>
+                <div><h3>Fondo principal</h3><p>#0F1B2D</p></div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-muestra" style="background:#FFFFFF;"></div>
+                <div><h3>Letras</h3><p>#FFFFFF</p></div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-muestra" style="background:#D4AF37;"></div>
+                <div><h3>Dorado</h3><p>#D4AF37</p></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grupo-colores">
+        <h3 class="titulo-modo">☀️ Modo día</h3>
+
+        <div class="colores-grid">
+            <div class="color-card">
+                <div class="color-muestra" style="background:#F4F6F8;"></div>
+                <div><h3>Fondo</h3><p>#F4F6F8</p></div>
+            </div>
+        <div class="color-card">
+                <div class="color-muestra" style="background:#0F1B2D;"></div>
+                <div><h3>Fondo principal</h3><p>#0F1B2D</p></div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-muestra" style="background:#B4BCC8;"></div>
+                <div><h3>Letras</h3><p>#B4BCC8</p></div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-muestra" style="background:#F3C749;"></div>
+                <div><h3>Dorado claro</h3><p>#F3C749</p></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+    <p class="center-align grey-text">Haz clic en cualquier imagen para verla en grande.</p>
+  </div>
+  <section id="tipografia" class="section type-section">
+      <h4 class="center-align">Tipografía</h4>
+      <div class="gold-line"></div>
+      <p class="center-align wf-intro">
+        Sistema tipográfico de League of Games. Se intercambiaron los roles originales:
+        Rubik pasa a ser la tipografía primaria y Open Sans la secundaria.
+      </p>
+
+      <div class="row wf-row">
+        <div class="col s12 m6">
+          <div class="type-card">
+            <h5>Tipografía primaria Rubik  — </h5>
+            <p class="type-sample-primary" style="font-size: 32px; line-height: 1.2;">League of Games</p>
+            <p>Uso principal: títulos y encabezados. Peso Regular (400), con una apariencia limpia y alta legibilidad en pantalla.</p>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="type-card">
+            <h5>Tipografía secundaria — Open sans</h5>
+            <p class="type-sample-secondary" style="font-size: 32px; line-height: 1.2;">Juega en equipo</p>
+            <p>Uso secundario: textos de apoyo y elementos complementarios. Peso Bold (700), con un trazo recto y técnico que conserva el carácter visual del logo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="type-card" style="margin-top: 18px;">
+        <h5 class="center-align">Escala tipográfica</h5>
+        <div class="type-scale"><span class="type-scale-label">Heading 1</span><span class="type-scale-sample" style="font-size: 40px;">League of Games</span><strong>40 px</strong></div>
+        <div class="type-scale"><span class="type-scale-label">Heading 2</span><span class="type-scale-sample" style="font-size: 32px;">League of Games</span><strong>32 px</strong></div>
+        <div class="type-scale"><span class="type-scale-label">Heading 3</span><span class="type-scale-sample" style="font-size: 24px;">League of Games</span><strong>24 px</strong></div>
+        <div class="type-scale"><span class="type-scale-label">Heading 4</span><span class="type-scale-sample" style="font-size: 20px;">League of Games</span><strong>20 px</strong></div>
+        <div class="type-scale"><span class="type-scale-label">Small</span><span class="type-scale-sample" style="font-size: 16px;">League of Games</span><strong>16 px</strong></div>
+        <div class="type-scale"><span class="type-scale-label">Tiny</span><span class="type-scale-sample" style="font-size: 14px;">League of Games</span><strong>14 px</strong></div>
+      </div>
+    </section>
+  </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="page-footer">
+    <div class="footer-copyright">
+      <div class="container center-align">
+        League of Games - Proyecto Integrador I - Grupo 50 - Univalle Tuluá
+      </div>
+    </div>
+  </footer>
+
+  <!-- CDN de Materialize JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/notifications.js"></script>
+</body>
+</html>
