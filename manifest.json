@@ -1,0 +1,22 @@
+{
+  "name": "League of Games",
+  "short_name": "LoG",
+  "description": "Plataforma centralizada para encontrar salas y servidores de Minecraft. Jugar solo no es un problema.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#D4AF37",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "img/logo-LoG-espada.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/logo-LoG-espada.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
